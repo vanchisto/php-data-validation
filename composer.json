@@ -1,0 +1,50 @@
+{
+  "name": "vanchisto/php-data-validation",
+  "description": "Vanchisto PHP Data Validation",
+  "keywords": [
+    "vanchisto",
+    "data",
+    "validation",
+    "phpstan",
+    "static analysis"
+  ],
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Ivan Chistyakov",
+      "email": "vanchisto@gmail.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "Vanchisto\\Data\\Validation\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "minimum-stability": "stable",
+  "require": {
+    "php": "^8.4"
+  },
+  "require-dev": {
+    "roave/security-advisories": "dev-latest",
+    "vanchisto/php-coding-style": "^1.1.0",
+    "vanchisto/php-testing": "^1.0.0"
+  },
+  "scripts": {
+    "test": [
+      "php-cs-fixer fix",
+      "phpcs -p",
+      "phpstan analyze",
+      "phpunit"
+    ]
+  },
+  "config": {
+    "sort-packages": true,
+    "optimize-autoloader": true
+  }
+}

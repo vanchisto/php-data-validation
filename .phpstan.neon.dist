@@ -1,0 +1,8 @@
+includes:
+  - vendor/vanchisto/php-testing/phpstan-extension/extension.php
+
+parameters:
+  level: 10
+  paths:
+    - src
+    - tests
